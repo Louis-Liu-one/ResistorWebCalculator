@@ -66,7 +66,7 @@ class Equation:
         return self.coefficients[i]
 
     def __setitem__(self, i, val):
-        '''将第i个未知数之系数设置为`val`。'''
+        '''将第`i`个未知数之系数设置为`val`。'''
         self.coefficients[i] = val
 
     def __add__(self, equation):
