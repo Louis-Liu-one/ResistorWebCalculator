@@ -1,8 +1,10 @@
 
 # 利用图论计算任意有限电阻网的等效电阻
 
-调用`gaussian_eqsolver`模块以计算电阻网各处电流，再计算电阻网总电流以得出等效电阻。Demo如下：
+调用`resistor_web_calculator`模块以计算电阻网各处电流，再计算电阻网总电流以得出等效电阻。Demo如下：
 ```python
+from gaussian_eqsolver import *
+from resistor_web_calculator import *
 # 求 a, d 之间的电阻，电流方向 a -> d
 nodea, noded = WireNode(), WireNode()
 nodeb, nodec = WireNode(), WireNode()  # 导线结点
